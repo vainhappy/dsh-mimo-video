@@ -800,7 +800,7 @@ export function apply(ctx, config) {
                 { type: 'text', text: question },
               ],
             }],
-            max_completion_tokens: 16384,
+            max_completion_tokens: 65536,
             stream: false,
           }),
           signal: AbortSignal.any([exec.signal, AbortSignal.timeout(config.timeoutMs)]),
